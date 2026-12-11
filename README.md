@@ -97,6 +97,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Saurabh6388k/LeetCode/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Saurabh6388k/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0099-recover-binary-search-tree](https://github.com/Saurabh6388k/LeetCode/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Saurabh6388k/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -546,6 +547,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Saurabh6388k/LeetCode/tree/master/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/Saurabh6388k/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Saurabh6388k/LeetCode/tree/master/0070-climbing-stairs) |
 | [0342-power-of-four](https://github.com/Saurabh6388k/LeetCode/tree/master/0342-power-of-four) |
 | [0368-largest-divisible-subset](https://github.com/Saurabh6388k/LeetCode/tree/master/0368-largest-divisible-subset) |
@@ -693,4 +695,8 @@
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/Saurabh6388k/LeetCode/tree/master/0493-reverse-pairs) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Saurabh6388k/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
