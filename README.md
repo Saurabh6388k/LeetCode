@@ -103,6 +103,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Saurabh6388k/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Saurabh6388k/LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/Saurabh6388k/LeetCode/tree/master/0450-delete-node-in-a-bst) |
+| [0493-reverse-pairs](https://github.com/Saurabh6388k/LeetCode/tree/master/0493-reverse-pairs) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/Saurabh6388k/LeetCode/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Saurabh6388k/LeetCode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0538-convert-bst-to-greater-tree](https://github.com/Saurabh6388k/LeetCode/tree/master/0538-convert-bst-to-greater-tree) |
@@ -243,6 +244,7 @@
 | [0435-non-overlapping-intervals](https://github.com/Saurabh6388k/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Saurabh6388k/LeetCode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Saurabh6388k/LeetCode/tree/master/0455-assign-cookies) |
+| [0493-reverse-pairs](https://github.com/Saurabh6388k/LeetCode/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/Saurabh6388k/LeetCode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/Saurabh6388k/LeetCode/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/Saurabh6388k/LeetCode/tree/master/0542-01-matrix) |
@@ -282,6 +284,7 @@
 | [0053-maximum-subarray](https://github.com/Saurabh6388k/LeetCode/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Saurabh6388k/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Saurabh6388k/LeetCode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0493-reverse-pairs](https://github.com/Saurabh6388k/LeetCode/tree/master/0493-reverse-pairs) |
 | [0654-maximum-binary-tree](https://github.com/Saurabh6388k/LeetCode/tree/master/0654-maximum-binary-tree) |
 ## Stack
 |  |
@@ -472,6 +475,7 @@
 ## Ordered Set
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/Saurabh6388k/LeetCode/tree/master/0493-reverse-pairs) |
 | [3244-shortest-distance-after-road-addition-queries-ii](https://github.com/Saurabh6388k/LeetCode/tree/master/3244-shortest-distance-after-road-addition-queries-ii) |
 ## Dynamic Programming
 |  |
@@ -649,10 +653,12 @@
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/Saurabh6388k/LeetCode/tree/master/0493-reverse-pairs) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Saurabh6388k/LeetCode/tree/master/0673-number-of-longest-increasing-subsequence) |
 ## Segment Tree
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/Saurabh6388k/LeetCode/tree/master/0493-reverse-pairs) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Saurabh6388k/LeetCode/tree/master/0673-number-of-longest-increasing-subsequence) |
 ## Longest Increasing Subsequence
 |  |
@@ -675,4 +681,12 @@
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Saurabh6388k/LeetCode/tree/master/0229-majority-element-ii) |
+## Merge Sort
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Saurabh6388k/LeetCode/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Saurabh6388k/LeetCode/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
